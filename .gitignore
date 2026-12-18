@@ -1,0 +1,15 @@
+# Ignore raw and large processed datasets
+dataset/raw/
+dataset/processed/orders_master.csv
+dataset/processed/order_items_enriched.csv
+*.csv
+
+# Allow small summary CSVs to be uploaded
+!dataset/processed/kpi_summary.csv
+!dataset/processed/rfm.csv
+
+# Python / VS Code / OS clutter (optional, good practice)
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
