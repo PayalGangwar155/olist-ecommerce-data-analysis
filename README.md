@@ -56,6 +56,7 @@ Analysis (SQL): Queried KPIs, monthly trends, delivery delays, and state-level b
 
 Dashboarding (Power BI): Built powerbi/olist_dashboard.pbix to visualize revenue, delivery performance, and customer satisfaction metrics.
 
-Dashboard Previews
+github link:
+link: https://github.com/PayalGangwar155/olist-ecommerce-data-analysis.git
 Author
 Payal — Data Analytics Project
